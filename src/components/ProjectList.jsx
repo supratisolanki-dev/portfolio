@@ -14,7 +14,13 @@ function ProjectList(){
         description:"A task management application that helps users organize their daily activities. It allows adding, updating, completing, and deleting tasks with an easy-to-use interface.",
         githubLink: "https://github.com/supratisolanki-dev/todo-app",
         liveLink: "https://todo-app-tb6i.vercel.app/"
-        }
+        },
+        {
+        title: "Weather App",
+        description: "A real-time weather application that fetches live weather data using the OpenWeatherMap API. Users can search any city to view current temperature, conditions, and weather icons.",
+        githubLink: "https://github.com/supratisolanki-dev/weather-app",
+        liveLink: "https://weather-app-omega-rust-74.vercel.app/"
+        },
     ];
 
 
