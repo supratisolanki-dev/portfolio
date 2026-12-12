@@ -1,6 +1,6 @@
 function Skills(){
 
-    const skills= ['React.js', 'JavaScript (ES6+)', 'HTML5', 'CSS3','Git & GitHub'];
+    const skills= ['React.js', 'JavaScript (ES6+)', 'HTML5', 'CSS3','Git & GitHub', 'Rest API(fetch)', 'React Router', 'localStorage', 'Vercel',];
 
     return(
         <div style={{padding:"20px", textAlign:"center"}}>
