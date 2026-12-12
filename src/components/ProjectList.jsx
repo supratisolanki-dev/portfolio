@@ -21,6 +21,12 @@ function ProjectList(){
         githubLink: "https://github.com/supratisolanki-dev/weather-app",
         liveLink: "https://weather-app-omega-rust-74.vercel.app/"
         },
+        {
+        title: "Expense Tracker",
+        description: "An expense tracking app with a calendar view. User can add and delete expenses by date, see daily and monthly totals, and data is saved in the browser using localStorage.",
+        githubLink: "https://github.com/supratisolanki-dev/expense-tracker",
+        liveLink:"https://expense-tracker-psi-henna-70.vercel.app/"
+        },
     ];
 
 
