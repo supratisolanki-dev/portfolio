@@ -3,6 +3,7 @@ import About from './components/About'
 import Skills from './components/Skills'
 import ProjectList from './components/ProjectList'
 import Contact from './components/Contact'
+import './App.css';
 
 function App() {
   return (

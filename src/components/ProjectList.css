@@ -1,0 +1,26 @@
+.slider-row{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.slider{
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    max-width: 900px;
+    padding: 20px 10px 40px;
+    scrollbar-width: none;
+}
+
+.slider::-webkit-scrollbar{
+    display:none;
+}
+
+.slide{
+    flex:0 0 auto;
+    scroll-snap-align: start;
+    display: flex;
+}
